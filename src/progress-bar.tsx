@@ -42,8 +42,13 @@ export function ProgressBar({
   const shortText = `${percentage}%`;
   const fullText = `${mode}:${done}/${total}`;
   const [width] = getTextLabelSize(fullText);
+  const fractionFirst = logseq.settings?.defaultLabel === "fraction";
   return (
-    <div className="todo-master-progress-bar">
+    <div
+      className={`todo-master-progress-bar${
+        fractionFirst ? " todo-master-progress-bar--fraction-first" : ""
+      }`}
+    >
       <div className="todo-master-progress-bar__bars">
         {renderBar(done, "done")}
         {renderBar(now, "now")}
