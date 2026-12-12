@@ -1,3 +1,10 @@
+# [1.11.0](https://github.com/pengx17/logseq-plugin-todo-master/compare/v1.10.3...v1.11.0) (2026-12-12)
+
+
+### Features
+
+* setting to show the fraction label by default ([#41](https://github.com/pengx17/logseq-plugin-todo-master/issues/41)) ([b353ec9](https://github.com/pengx17/logseq-plugin-todo-master/commit/b353ec9b0063532cead96c5e5df62ffa6522c519)), closes [#15](https://github.com/pengx17/logseq-plugin-todo-master/issues/15)
+
 ## [1.10.3](https://github.com/pengx17/logseq-plugin-todo-master/compare/v1.10.2...v1.10.3) (2022-08-31)
 
 
