@@ -85,3 +85,25 @@
   color: red;
   transform: translate(0, -2px);
 }
+/* "defaultLabel" setting: show the fraction by default, percentage on hover */
+.todo-master-progress-bar--fraction-first
+  .todo-master-progress-bar__percentage-label {
+  opacity: 0;
+}
+
+.todo-master-progress-bar--fraction-first
+  .todo-master-progress-bar__fraction-label {
+  opacity: 1;
+}
+
+.todo-master-progress-bar--fraction-first
+  .todo-master-progress-bar__label:hover
+  .todo-master-progress-bar__percentage-label {
+  opacity: 1;
+}
+
+.todo-master-progress-bar--fraction-first
+  .todo-master-progress-bar__label:hover
+  .todo-master-progress-bar__fraction-label {
+  opacity: 0;
+}
